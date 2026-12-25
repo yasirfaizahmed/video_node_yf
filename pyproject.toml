@@ -19,7 +19,6 @@ license = {file = "LICENSE"}
 #     "Environment :: NPU :: Huawei Ascend",  # Huawei Ascend support
 #     "Environment :: GPU :: Apple Metal",    # Apple Metal support
 # ]
-# pat-1c9010e5-d4dc-4fbc-ba4e-98635e8bf7c0
 
 [project.urls]
 Repository = "https://github.com/yasirfaizahmed/video_node_yf"
